@@ -1,6 +1,6 @@
 <?php
 
-namespace Twithers\StatamicIconsPlus\Tests;
+namespace Twithers\IconsPlus\Tests;
 
 class ExampleTest extends TestCase
 {

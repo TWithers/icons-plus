@@ -11,10 +11,11 @@
         }
     },
     "require": {
+        "php": "^8.3",
         "statamic/cms": "^6.0"
     },
     "require-dev": {
-        "orchestra/testbench": "^10.0"
+        "orchestra/testbench": "^10.8 || ^11.0"
     },
     "config": {
         "allow-plugins": {
@@ -24,7 +25,7 @@
     "extra": {
         "statamic": {
             "name": "Icons Plus",
-            "description": "Icons Plus fieldtype for Statamic. Uses the iconify.design library to provide a searchable list of icons."
+            "description": "Icons Plus FieldType for Statamic. Uses the iconify.design library to provide a searchable list of icons."
         },
         "laravel": {
             "providers": [

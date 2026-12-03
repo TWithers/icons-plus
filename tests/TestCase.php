@@ -1,8 +1,8 @@
 <?php
 
-namespace Twithers\StatamicIconsPlus\Tests;
+namespace Twithers\IconsPlus\Tests;
 
-use Twithers\StatamicIconsPlus\ServiceProvider;
+use Twithers\IconsPlus\ServiceProvider;
 use Statamic\Testing\AddonTestCase;
 
 abstract class TestCase extends AddonTestCase
